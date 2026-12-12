@@ -48,8 +48,5 @@ The study examined whether personalised trauma-related sounds could be delivered
 ## Scientific Interpretation
 The paper does not establish treatment efficacy. It is a feasibility platform that identifies open questions for future controlled trials.
 
-## Acknowledgment
-AI tools were used during preparation of some supporting materials. The research claims and final submission should be checked by the student, and any acknowledgement required by the university or assignment instructions should be retained.
-
 ## Reproducibility
 Historical spreadsheet-correction scripts are retained as development records; they are not required to read the final report. Before running any script, check its input and output paths and confirm that it operates on a copy of the spreadsheet.
