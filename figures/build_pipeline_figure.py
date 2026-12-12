@@ -1,16 +1,4 @@
 #!/usr/bin/env python3
-"""Regenerate Kobe_SES_Research_Pipeline.png (1920x1280) deterministically.
-
-Recreated in matplotlib 3.6.3 (no original generation script was found).
-Layout matched visually from the previous PNG:
-  - dark-navy participant-flow banner on top (13 -> 8 -> 6)
-  - Stage 1-4 across the top row, Stage 8-5 across the bottom row
-  - dashed AI-validation box in the middle (unchanged)
-  - source footer at the bottom
-FIX applied here (Stage 4 box only): real-time technician staging text,
-new Inputs/Outputs, and a grey post-hoc-scoring note at the bottom of
-the Stage 4 box. Nothing else was changed.
-"""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
