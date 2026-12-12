@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Kobe SES fact-check database correction script.
-Source: Ino et al. medRxiv preprint 10.64898/2026.05.02.26352243v1 (posted 4 May 2026).
-Uses portable paths based on script location.
-"""
-
 import pathlib
 import copy
 import math
