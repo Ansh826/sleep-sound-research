@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Round-2 corrections: mark discrepancy log #1/#4 SUPERSEDED (by #10/#15,
-history retained) and add exact supplement .docx filename to every
-Table S2/S3 citation cell that lacks it. No verified values changed.
-Preprint: Ino et al., medRxiv 4 May 2026, DOI 10.64898/2026.05.02.26352243v1.
-S1=supp_dc1.docx, S2=supp_dc2.docx, S3=supp_dc3.docx."""
 import copy, math, pathlib
 import openpyxl
 from openpyxl.styles import Font, PatternFill
