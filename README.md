@@ -1,43 +1,55 @@
-# Kobe SES Research Assignment
+# SleepSound Research
 
-This repository contains the research report and supporting materials for a Kobe University selection assignment on the study below.
+## Project Overview
+A scientific repository for the study "Sound Exposure During Sleep (SES) in PTSD Patients: An Open-Label Feasibility Study" by Ino et al. (medRxiv preprint, 4 May 2026, DOI: 10.64898/2026.05.02.26352243v1, trial registration jRCT1030230706).
 
-**Primary paper:** Ino K, et al. *Sound Exposure During Sleep (SES) in PTSD Patients: An Open-Label Feasibility Study.* medRxiv preprint, posted 4 May 2026. https://doi.org/10.64898/2026.05.02.26352243v1 
-**Trial registration:** jRCT1030230706
-
-## Assignment
-
-The assignment asks for:
-1. A summary of three major findings and their significance.
-2. Identification of questions that remain for future research.
-3. Proposed experiments addressing those questions.
-
-The submitted report is designed as a two-page A4 document and includes a research-design figure.
-
-## Repository contents
-
+## Repository Contents
 | Directory | Contents |
 |---|---|
-| `report/` | Assignment report, source HTML, and report figure |
-| `guide/` | Plain-language guide to the study and assignment |
-| `manual/` | Detailed research reference and fact-checking notes |
-| `interview-preparation/` | Interview explanations, questions, and preparation material |
-| `fact-check-database/` | Spreadsheet of claims, source locations, and corrections |
-| `figures/` | Research-pipeline and experimental-design figures and their source code |
+| `report/` | Research report and figure (sleep-sound-research-report.pdf) |
+| `guide/` | Plain-language study guide (sleep-sound-research-guide.pdf) |
+| `manual/` | Research reference and fact-checking notes (sleep-sound-research-manual.pdf) |
+| `fact-check-database/` | Spreadsheet of verified claims, source locations, and corrections |
+| `figures/` | Research pipeline and experimental-design figures |
 | `docs/` | Paper summary and literature review |
 
-## Scientific interpretation
+## Scientific Background
+The study examined whether personalised trauma-related sounds could be delivered during slow-wave sleep (stage N3) as a possible approach to modifying trauma-related distress.
 
-The paper is an open-label feasibility study with six overnight completers. It does not establish treatment efficacy. Version A and Version B were introduced sequentially rather than randomly assigned, so differences between versions may be affected by time and participant differences.
+## Study Design
+- Open-label, uncontrolled feasibility study
+- Six participants completed overnight SES
+- 13 consented, 8 entered sound development, 6 completed overnight procedure
+- Version A and Version B introduced sequentially (not randomised)
+- Sound delivery operated manually by on-site sleep technician
+- AI sleep classifier used for technical validation only; did not control playback
 
-The report distinguishes technical feasibility from clinical efficacy and identifies the principal limitations of the study. The AI sleep classifier described in the materials was used for technical validation; it did not control sound playback. Overnight stimulation was operated by the on-site sleep technician.
+## Main Findings (interpret cautiously)
+1. **Feasibility:** Overnight SES during N3 is technically possible without grossly disrupting sleep
+2. **Distress ratings:** Differences between protocol versions are exploratory; not proof of efficacy
+3. **PTSD symptom measures:** Non-significant total PCL-5 change; exploratory difference in intrusion subscale
 
-## Sources and attribution
+## Important Limitations
+- Open-label, uncontrolled design
+- Six overnight completers
+- No randomised sham-control group
+- Sequential protocol versions (version and enrolment month confounded, r=0.96)
+- Short follow-up (1–4 weeks)
+- Findings may not generalise beyond study population
 
-The medRxiv preprint is the primary source for the study description and reported findings. Consult the paper and its supplementary materials before reusing numerical claims. The preprint has not necessarily undergone peer review.
+## Repository Structure
+- `report/` — The 2-page A4 assignment report and figure
+- `guide/` — Beginner's guide to the paper and assignment
+- `manual/` — Master research manual with discrepancy log
+- `fact-check-database/` — 47 verified-claim rows and 36-entry discrepancy log
+- `figures/` — Pipeline and experimental-design figures
+- `docs/` — Literature review and paper summary
 
+## Scientific Interpretation
+The paper does not establish treatment efficacy. It is a feasibility platform that identifies open questions for future controlled trials.
+
+## Acknowledgment
 AI tools were used during preparation of some supporting materials. The research claims and final submission should be checked by the student, and any acknowledgement required by the university or assignment instructions should be retained.
 
 ## Reproducibility
-
-The final report and figures are included alongside supporting source files. Historical spreadsheet-correction scripts are retained as development records; they are not required to read the final report. Before running any script, check its input and output paths and confirm that it operates on a copy of the spreadsheet.
+Historical spreadsheet-correction scripts are retained as development records; they are not required to read the final report. Before running any script, check its input and output paths and confirm that it operates on a copy of the spreadsheet.

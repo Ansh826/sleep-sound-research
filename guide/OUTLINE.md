@@ -1,5 +1,9 @@
-# Guide: Contents
+# SleepSound Research: Guide
 
+## Overview
+A research repository on sound exposure during sleep in PTSD patients, based on the Ino et al. medRxiv preprint.
+
+## Contents
 1. **Assignment overview** — the three tasks, report format, and selection process.
 2. **Key concepts** — PTSD, sound exposure during sleep, slow-wave sleep, N3, and closed-loop delivery.
 3. **Study design** — participant flow, protocol versions, and overnight procedure.
